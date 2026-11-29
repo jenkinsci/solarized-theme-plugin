@@ -9,9 +9,6 @@
   --elevation-3-background: oklch(from var(--solarized-bg) calc(l + 0.085) c h);
   --elevation-4-background: oklch(from var(--solarized-bg) calc(l + 0.12) c h);
 
-  /* Table - deprecated */
-  --table-background: var(--card-background);
-
   /* Tab bar - deprecated */
   --tabs-item-background--selected: var(--card-border-color);
 
@@ -40,9 +37,6 @@
     --elevation-2-background: oklch(from var(--solarized-bg) calc(l + 0.05) c h);
     --elevation-3-background: oklch(from var(--solarized-bg) calc(l + 0.085) c h);
     --elevation-4-background: oklch(from var(--solarized-bg) calc(l + 0.12) c h);
-
-    /* Table - deprecated */
-    --table-background: var(--card-background);
 
     /* Tab bar - deprecated */
     --tabs-item-background--selected: var(--card-border-color);

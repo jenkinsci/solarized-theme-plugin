@@ -15,11 +15,10 @@ Learn more about the Solarized color scheme on [Ethan Schoonover's website](http
 
 ## Usage
 
-After installing this plugin, go to _Manage Jenkins » Appearance » Themes_ and select one of the Solarized themes listed there:
+After installing this plugin, go to _Manage Jenkins » Appearance » Theme_ and select the Solarized themes for light and/or dark mode:
 
-* Solarized (System), which will be light or dark depending on user preference.
-* Solarized Dark, which will be dark for all users
-* Solarized Light, which will be light for all users
+* Solarized Light
+* Solarized Dark
 
 ## Contributing
 

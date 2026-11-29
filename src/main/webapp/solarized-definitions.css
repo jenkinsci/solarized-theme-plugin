@@ -12,16 +12,8 @@
   /* Tabs - Deprecated */
   --tabs-background: var(--table-background);
 
-  /* Table */
-  --table-background: color-mix(in srgb, var(--background) 92.5%, var(--text-color-secondary));
-
   /* Side panel */
   --panel-border-color: color-mix(in srgb, var(--text-color-secondary) 15%, var(--card-background));
-
-  /* Form */
-  --input-color: color-mix(in srgb, var(--text-color-secondary) 3%, var(--background));
-  --input-border: color-mix(in srgb, var(--text-color-secondary) 30%, var(--background));
-  --input-border-hover: color-mix(in srgb, var(--text-color-secondary) 40%, var(--background));
 
   /* Default button */
   --button-background: oklch(from var(--text-color-secondary) l c h / 0.075);
@@ -41,9 +33,6 @@
       from var(--text-color-secondary) l c h / 0.15
   );
   --item-box-shadow--focus: oklch(from var(--text-color-secondary) l c h / 0.1);
-
-  /* Card */
-  --card-background: var(--solarized-card);
 
   /* Colors */
   --light-blue: oklch(from var(--blue) calc(l + 0.2) c h);
@@ -66,4 +55,23 @@
   --dark-red: oklch(from var(--red) calc(l - 0.2) c h);
   --light-yellow: oklch(from var(--yellow) calc(l + 0.2) c h);
   --dark-yellow: oklch(from var(--yellow) calc(l - 0.2) c h);
+
+  /* Backwards compatibility - Jenkins versions without elevation backgrounds */
+  --card-background: var(--elevation-2-background);
+  --table-background: var(--elevation-2-background);
+  --input-color: var(--elevation-2-background);
+  --overlay-surface-background: var(--elevation-3-background);
+  --dialog-background: var(--elevation-3-background);
+  --body-background-top: color-mix(in oklch, white 2%, var(--elevation-1-background));
+  --body-background-bottom: color-mix(in oklch, black 0.5%, var(--elevation-1-background));
+
+  .app-page-frame__background::before {
+    --background: var(--body-background-bottom);
+
+    background-color: var(--body-background-bottom);
+  }
+
+  .jenkins-bottom-app-bar__shadow:not(.jenkins-dialog *) {
+    --background: var(--body-background-bottom);
+  }
 }

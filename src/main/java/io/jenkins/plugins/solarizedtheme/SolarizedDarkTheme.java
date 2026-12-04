@@ -16,7 +16,8 @@ public class SolarizedDarkTheme extends AbstractSolarizedTheme {
     }
 
     @Extension
-    @Symbol("solarizedDark")
+    // The old system symbol remains loadable as Solarized Dark.
+    @Symbol({"solarizedDark", "solarizedSystem"})
     public static class DescriptorImpl extends AbstractSolarizedThemeDescriptor {
 
         @Override

@@ -1,0 +1,4 @@
+disableUserThemes: true
+theme:
+  dark: "solarizedDark"
+  light: "solarizedLight"

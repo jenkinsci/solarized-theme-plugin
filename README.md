@@ -20,6 +20,17 @@ After installing this plugin, go to _Manage Jenkins » Appearance » Theme_ and 
 * Solarized Light
 * Solarized Dark
 
+Existing instance settings using Solarized (System) migrate to Solarized Light and Solarized Dark.
+The legacy JCasC value `theme: "solarizedSystem"` loads as Solarized Dark for both modes; use the following to follow the system setting:
+
+```yaml
+appearance:
+  themeManager:
+    theme:
+      light: "solarizedLight"
+      dark: "solarizedDark"
+```
+
 ## Contributing
 
 Refer to our [contribution guidelines](https://github.com/jenkinsci/.github/blob/master/CONTRIBUTING.md).

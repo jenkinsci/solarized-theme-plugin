@@ -1,0 +1,7 @@
+---
+appearance:
+  themeManager:
+    disableUserThemes: true
+    theme:
+      light: "solarizedLight"
+      dark: "solarizedDark"
